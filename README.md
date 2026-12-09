@@ -2,27 +2,18 @@
 
 ## Top CAS & Practice Accounting Ecosystem
 
-
-
 <div align="center">
 
+![Awesome CAS & Practice Accounting Banner](assets/banner.svg)
 
+<br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-CAS-Practice-Accounting?style=flat-square)](https://github.com/ishandutta2007/Awesome-CAS-Practice-Accounting/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-CAS-Practice-Accounting?style=flat-square)](https://github.com/ishandutta2007/Awesome-CAS-Practice-Accounting/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -118,7 +109,7 @@ This repository tracks the end-to-end CAS practice management, multi-client acco
 
 
 
-> Client Accounting Services (CAS) is the fastest-growing revenue line across CPA and advisory firms globally, fueling a **$15B+ practice management and financial close software market**. While **QuickBooks Online Accountant**, **Xero Practice Manager**, and **Sage Intacct** anchor multi-client accounting ledgers, specialized practice platforms (**Karbon**, **TaxDome**, **Canopy**, **Ignition**) streamline client collaboration and billing, and close-management leaders (**BlackLine**, **FloQast**, **Numeric**) automate month-end tie-outs—while tech-forward practices self-host **Odoo**, **ERPNext**, **Akaunting**, **Kimai**, and **Paperless-ngx** for full data sovereignty.
+> Client Accounting Services (CAS) is the fastest-growing revenue line across CPA and advisory firms globally, fueling a **$15B+ practice management and financial close software market**. The sector is **moderately fragmented**: multi-client general ledgers are concentrated among a few dominant leaders (**QuickBooks Online Accountant**, **Xero Practice Manager**, **Sage Intacct**), while practice management, client portals, billing, and close-automation layers remain fragmented across specialized platforms (**Karbon**, **TaxDome**, **Canopy**, **Ignition**, **BlackLine**, **FloQast**, **Numeric**)—alongside tech-forward practices that self-host **Odoo**, **ERPNext**, **Akaunting**, **Kimai**, and **Paperless-ngx** for full data sovereignty.
 
 
 
@@ -149,3 +140,56 @@ Below is a detailed comparison of commercial SaaS platforms for CAS Practice Man
 | **[FloQast](https://floqast.com)** | **$1.6B Valuation** ($290M+ raised, Series E unicorn) | ✅ Accountant-built **Close Management**, **Account Reconciliation**, **FloQast Ops**, and **Compliance** platform integrating directly with NetSuite, Sage Intacct, and QBO. | Trial-balance tie-outs, Excel/Google Sheets workpaper sync, AI flux analysis & close checklists | **Starts at ~$15,000–$30,000+/year** (scaled by users & entities) | **No free tier or self-serve free trial** (live guided demo & close readiness walkthrough only) |
 
 | **[Karbon](https://karbonhq.com)** | **~$300M+ Valuation** ($66M+ raised, Series B) | 🟣 Collaborative practice management platform built for modern accounting and CAS firms combining shared email triage, recurring work templates, client portals, and billing. | Triage email inbox, recurring CAS close workflows, automated client reminders & time/billing | **$59/user/month** (Team, billed annually); **$89/user/month** (Business); custom Enterprise | **14-day free trial** with pre-built CAS & bookkeeping workflow templates |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Category | Core Capabilities | License |
+|:---|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🏢 Multi-Company ERP & Accounting | Full modular ERP with double-entry accounting, multi-company ledgers, invoicing, and bank synchronization. | LGPL-3.0 |
+| **[Nextcloud](https://github.com/nextcloud/server)** | [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) | 📁 Self-Hosted Client Portal | Secure self-hosted file sharing, client document portals, audit logs, and workflow automation for CPA firms. | AGPL-3.0 |
+| **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | 🧾 OCR & Document Vault | Automated OCR intake, tagging, and archival for client receipts, invoices, and tax workpapers. | GPL-3.0 |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 📊 Multi-Entity Accounting ERP | Open-source ERP with multi-currency general ledger, cost centers, asset management, and financial statements. | GPL-3.0 |
+| **[Documenso](https://github.com/documenso/documenso)** | [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) | ✍️ Open-Source E-Signatures | Self-hostable engagement letter and tax authorization signing platform with audit trails. | AGPL-3.0 |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | 💳 Recurring Billing & Invoicing | Recurring retainer invoicing, time tracking, client portal, and payment gateway integrations. | Elastic-2.0 |
+| **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | 📒 Online Accounting Software | Free, open-source accounting platform for small businesses and bookkeeping practices with client portals. | GPL-3.0 |
+| **[DocuSeal](https://github.com/docusealco/docuseal)** | [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers) | 📝 Document Signing & Forms | Fast, self-hosted PDF form filling and e-signature workflows for client onboarding and engagement letters. | AGPL-3.0 |
+| **[Dolibarr](https://github.com/Dolibarr/dolibarr)** | [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | 🧩 ERP & CRM Suite | Modular open-source ERP/CRM with double-entry accounting, invoicing, and expense management. | GPL-3.0 |
+| **[Beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | 📜 Plain-Text Double-Entry Ledger | Python-based plain-text double-entry accounting system ideal for automated reconciliations and auditability. | GPL-2.0 |
+| **[Kimai](https://github.com/kimai/kimai)** | [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | ⏱️ Practice Time Tracking | Multi-user time tracking, project budgets, and billable hours export for accounting & advisory teams. | MIT |
+| **[hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | ⚡ Plain-Text Accounting Engine | Fast, reliable plain-text accounting tool for CLI, web, and automated CSV/OFX bank statement tie-outs. | GPL-3.0 |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** | [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | 💰 Double-Entry Desktop Ledger | Mature personal and small-business double-entry accounting with QIF/OFX/HBCI import and scheduled transactions. | GPL-2.0+ |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** | [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | 📈 Modern Open-Source Accounting | Core accounting & financial reporting platform with automated bank rules, invoicing, and multi-currency support. | AGPL-3.0 |
+| **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** | [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) | 🏛️ Enterprise Double-Entry ERP | Battle-tested open-source ERP and double-entry accounting system with strict audit controls. | GPL-2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-CAS-Practice-Accounting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-CAS-Practice-Accounting&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome CAS & Practice Accounting**! 🙏  
+If you find this curated directory helpful for your accounting practice, fractional CFO workflow, or close automation stack, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing your favorite CAS tools
+- 📢 **Sharing** it with fellow CPAs, bookkeepers, and fintech builders
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request or open an Issue to add new CAS platforms, open-source accounting tools, or updated pricing/tier details.
+
+---
+
+## ⚖️ Disclaimer
+
+This repository is for informational purposes only. Pricing, valuations, and feature sets are subject to change by their respective vendors—always verify directly with the vendor before making purchasing decisions.
